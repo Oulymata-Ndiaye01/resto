@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Projets Bootstrap</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    /* HERO SECTIONS */
+    .hero-restaurant {
+      background: url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092") center/cover no-repeat;
+      height: 70vh;
+    }
+
+    .hero-voyage {
+      background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") center/cover no-repeat;
+      height: 70vh;
+    }
+
+    .hero-overlay {
+      background-color: rgba(0,0,0,0.5);
+      height: 100%;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== -->
+<!-- ===== RESTAURANT ===== -->
+<!-- ===================== -->
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">🍽️ Gourmet Palace</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navRestaurant">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navRestaurant">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="hero-restaurant">
+  <div class="hero-overlay d-flex justify-content-center align-items-center text-white text-center">
+    <div>
+      <h1>Saveurs d’exception</h1>
+      <p>Une expérience culinaire unique</p>
+      <button class="btn btn-warning">Voir le menu</button>
+    </div>
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="text-center mb-4">Notre Menu</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Pâtes crémeuses</h5>
+          <p class="card-text">Sauce maison et parmesan</p>
+          <span class="badge bg-success">12€</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Burger gourmet</h5>
+          <p class="card-text">Bœuf grillé & fromage fondant</p>
+          <span class="badge bg-success">15€</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1601972599720-36938d4ecd31" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Dessert chocolat</h5>
+          <p class="card-text">Fondant cœur coulant</p>
+          <span class="badge bg-success">7€</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container my-5">
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5" class="img-fluid rounded">
+    </div>
+    <div class="col-md-6">
+      <h3>À propos de nous</h3>
+      <p>
+        Gourmet Palace est un restaurant fictif dédié à la cuisine raffinée,
+        mêlant tradition et modernité dans une ambiance chaleureuse.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="text-center mb-4">Contact</h2>
+  <form class="row g-3">
+    <div class="col-md-6">
+      <input type="text" class="form-control" placeholder="Nom">
+    </div>
+    <div class="col-md-6">
+      <input type="email" class="form-control" placeholder="Email">
+    </div>
+    <div class="col-12">
+      <textarea class="form-control" rows="4" placeholder="Message"></textarea>
+    </div>
+    <div class="col-12 text-center">
+      <button class="btn btn-dark">Envoyer</button>
+    </div>
+  </form>
+</section>
+
+<footer class="bg-dark text-white text-center py-3">
+  <p>© 2026 Gourmet Palace</p>
+  <i class="bi bi-facebook me-2"></i>
+  <i class="bi bi-instagram me-2"></i>
+  <i class="bi bi-twitter"></i>
+</footer>
+
+<hr class="my-5">
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container">
+    <a class="navbar-brand" href="#">✈️ TravelDream</a>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Destinations</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Circuits</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="hero-voyage">
+  <div class="hero-overlay d-flex justify-content-center align-items-center text-white text-center">
+    <div>
+      <h1>Explorez le monde</h1>
+      <p>Des voyages inoubliables</p>
+      <button class="btn btn-primary">Découvrir</button>
+    </div>
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="text-center mb-4">Destinations</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" class="card-img-top">
+        <div class="card-body">
+          <h5>Paris</h5>
+          <p>Ville de l’amour</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" class="card-img-top">
+        <div class="card-body">
+          <h5>Bali</h5>
+          <p>Paradis tropical</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1" class="card-img-top">
+        <div class="card-body">
+          <h5>New York</h5>
+          <p>La ville qui ne dort jamais</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="text-center mb-4">Nos Circuits</h2>
+  <div class="accordion" id="voyages">
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#v1">
+          Circuit Europe
+        </button>
+      </h2>
+      <div id="v1" class="accordion-collapse collapse show">
+        <div class="accordion-body">
+          Voyage organisé à travers les capitales européennes.
+          <a href="#">Voir les détails</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#v2">
+          Circuit Asie
+        </button>
+      </h2>
+      <div id="v2" class="accordion-collapse collapse">
+        <div class="accordion-body">
+          Découvrez les cultures asiatiques.
+          <a href="#">Voir les détails</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="text-center mb-4">Contact</h2>
+  <form>
+    <input class="form-control mb-3" placeholder="Nom">
+    <input class="form-control mb-3" placeholder="Email">
+    <input class="form-control mb-3" placeholder="Destination souhaitée">
+    <textarea class="form-control mb-3" placeholder="Message"></textarea>
+    <button class="btn btn-primary w-100">Envoyer</button>
+  </form>
+</section>
+
+<footer class="bg-light text-center py-3">
+  © 2026 TravelDream
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
